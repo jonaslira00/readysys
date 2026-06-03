@@ -1,0 +1,55 @@
+@baseUrl = http://localhost:8080
+
+### Cadastrar aluno
+POST {{baseUrl}}/alunos
+Content-Type: application/json
+
+{
+  "nome": "Jonas Lira Santos",
+  "dataNascimento": "2000-06-28",
+  "genero": "M",
+  "telefone": "82999999999",
+  "celular": "82983233223",
+  "email": "jonas@email.com",
+  "observacao": "Aluno iniciante",
+  "endereco": "Residencial RBJ",
+  "numero": "8",
+  "complemento": "Condominio",
+  "bairro": "Centro",
+  "cidade": "Arapiraca",
+  "estado": "AL",
+  "cep": "57777432"
+}
+
+### Listar Alunos
+GET {{baseUrl}}/alunos
+
+### Listar alunos com paginação
+GET {{baseUrl}}/alunos?page=0&size=10&sort=nome,asc
+
+### Buscar aluno por ID
+GET {{baseUrl}}/alunos/1
+
+### Atualizar aluno
+PUT {{baseUrl}}/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "Jonas Lira Santos Atualizado",
+  "dataNascimento": "2000-06-28",
+  "genero": "M",
+  "telefone": "82999999999",
+  "celular": "82983233223",
+  "email": "jonas@email.com",
+  "observacao": "Aluno iniciante",
+  "endereco": "Residencial RBJ",
+  "numero": "8",
+  "complemento": "Condominio",
+  "bairro": "Centro",
+  "cidade": "Arapiraca",
+  "estado": "AL",
+  "cep": "57777432"
+}
+
+### Excluir aluno por ID
+DELETE {{baseUrl}}/aluno/1

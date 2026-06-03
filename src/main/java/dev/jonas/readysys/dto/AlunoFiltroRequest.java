@@ -1,0 +1,10 @@
+package dev.jonas.readysys.dto;
+
+public record AlunoFiltroRequest(
+        String nome,
+        String email,
+        String celular,
+        String cidade,
+        String estado
+) {
+}

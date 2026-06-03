@@ -1,0 +1,11 @@
+package dev.jonas.readysys.projection;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+public interface FaturasEmAbertoProjection {
+    Long getMatriculaId();
+    String getAlunoNome();
+    LocalDate getDataVencimento();
+    BigDecimal getValor();
+}
